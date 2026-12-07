@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <part-list>
+    <score-part id="P1">
+      <part-name>Voice</part-name>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <!-- Repeated part: lines 1-2 are verse 1, lines 3-4 verse 2 -->
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <key><fifths>0</fifths></key>
+        <time><beats>4</beats><beat-type>4</beat-type></time>
+        <clef><sign>G</sign><line>2</line></clef>
+      </attributes>
+      <note>
+        <pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>1. Verse one</text></lyric>
+        <lyric number="2"><syllabic>single</syllabic><text>Verse one</text></lyric>
+        <lyric number="3"><syllabic>single</syllabic><text>2. Verse two</text></lyric>
+        <lyric number="4"><syllabic>single</syllabic><text>Verse two</text></lyric>
+      </note>
+    </measure>
+    <!-- First ending (lines 1 and 3); the repeat is also taken after the D.C. -->
+    <measure number="2">
+      <barline location="left"><ending number="1" type="start">1.</ending></barline>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch><duration>4</duration><type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>part one,</text></lyric>
+        <lyric number="3"><syllabic>single</syllabic><text>part one,</text></lyric>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+        <ending number="1" type="stop"/>
+        <repeat direction="backward" after-jump="yes"/>
+      </barline>
+    </measure>
+    <!-- Second ending (lines 2 and 4); D.C. for verse 2 on pass 1 only -->
+    <measure number="3">
+      <barline location="left"><ending number="2" type="start">2.</ending></barline>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><type>whole</type>
+        <lyric number="2"><syllabic>single</syllabic><text>part two.</text></lyric>
+        <lyric number="4"><syllabic>single</syllabic><text>part two.</text></lyric>
+      </note>
+      <direction placement="above">
+        <direction-type><words>D.C.</words></direction-type>
+        <sound dacapo="yes" time-only="1"/>
+      </direction>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+        <ending number="2" type="discontinue"/>
+      </barline>
+    </measure>
+  </part>
+</score-partwise>
