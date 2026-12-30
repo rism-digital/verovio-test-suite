@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Rests in the top one of three layers</title>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-12-28">2026-12-28</date>
+            <pubPlace>
+               <ref target="https://github.com/rism-digital/verovio/issues/4704" />
+            </pubPlace>
+         </pubStmt>
+         <notesStmt>
+            <annot>The rests should be above the notes of the other layers, in both measures alike.</annot>
+         </notesStmt>
+      </fileDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="4" meter.unit="4">
+                  <staffGrp>
+                     <staffDef n="1" lines="5" clef.shape="G" clef.line="2" />
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <rest dur="4" />
+                           <rest dur="8" />
+                           <note dur="8" oct="5" pname="c" />
+                           <note dur="2" oct="5" pname="d" />
+                        </layer>
+                        <layer n="2">
+                           <note dur="1" oct="4" pname="b" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="2" right="end">
+                     <staff n="1">
+                        <layer n="1">
+                           <rest dur="4" />
+                           <rest dur="8" />
+                           <note dur="8" oct="5" pname="c" />
+                           <note dur="2" oct="5" pname="d" />
+                        </layer>
+                        <layer n="2">
+                           <note dur="1" oct="4" pname="b" />
+                        </layer>
+                        <layer n="3">
+                           <note dur="1" oct="4" pname="e" />
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
