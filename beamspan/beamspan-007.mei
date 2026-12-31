@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title type="main">Beams spanning rests</title>
+            <respStmt>
+               <persName role="encoder">Klaus Rettinghaus</persName>
+            </respStmt>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-12-31T13:52:29" />
+            <pubPlace>
+               <ref target="https://github.com/rism-digital/verovio/pull/4709" />
+            </pubPlace>
+         </pubStmt>
+         <seriesStmt>
+            <title>Verovio test suite</title>
+         </seriesStmt>
+         <notesStmt>
+            <annot>Beam spans can start and end on rests.</annot>
+         </notesStmt>
+      </fileDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef>
+                  <staffGrp>
+                     <staffDef n="1" lines="5" clef.shape="C" clef.line="1" meter.count="9" meter.unit="8" />
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure>
+                     <staff n="1">
+                        <layer n="1">
+                           <rest xml:id="n1" dur="8" />
+                           <note dur="8" oct="4" pname="d" />
+                           <note xml:id="n3" dur="8" oct="4" pname="e" />
+                           <note xml:id="n4" dur="8" oct="4" pname="f" />
+                           <rest dur="8" />
+                           <note xml:id="n6" dur="8" oct="4" pname="g" />
+                           <note xml:id="n7" dur="8" oct="4" pname="a" />
+                           <note dur="8" oct="4" pname="b" />
+                           <rest xml:id="n9" dur="8" />
+                        </layer>
+                     </staff>
+                     <beamSpan startid="#n1" endid="#n3" />
+                     <beamSpan startid="#n4" endid="#n6" />
+                     <beamSpan startid="#n7" endid="#n9" />
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
