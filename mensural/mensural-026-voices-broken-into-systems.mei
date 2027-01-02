@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Mensural voices broken into systems</title>
+            <respStmt>
+               <persName role="encoder">Ed Wei</persName>
+            </respStmt>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-12-10" type="encoding-date">2026-12-10</date>
+            <pubPlace>
+               <ref target="https://github.com/rism-digital/verovio/pull/4674" />
+            </pubPlace>
+         </pubStmt>
+         <seriesStmt>
+            <title>Verovio test suite</title>
+         </seriesStmt>
+         <notesStmt>
+            <annot>Two mensural voices are too long for one system. The music can be broken only where both voices have a note at the same time, which is at every breve. The second voice has two semibreves for each breve of the first, so that the last notes of the second voice come after the last place where the music can be broken.</annot>
+            <annot>Every note is expected to be drawn, with the last semibreve of the second voice in the last system.</annot>
+         </notesStmt>
+      </fileDesc>
+      <encodingDesc>
+         <appInfo>
+            <application version="6.5.0-dev" label="0">
+               <name>Verovio</name>
+            </application>
+         </appInfo>
+      </encodingDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef>
+                  <staffGrp>
+                     <staffDef n="1" notationtype="mensural.white" lines="5" clef.shape="C" clef.line="3" />
+                     <staffDef n="2" notationtype="mensural.white" lines="5" clef.shape="C" clef.line="4" />
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <staff n="1">
+                     <layer n="1">
+                        <mensur sign="C" tempus="2" prolatio="2" />
+                        <note dur="brevis" oct="4" pname="c" />
+                        <note dur="brevis" oct="4" pname="d" />
+                        <note dur="brevis" oct="4" pname="e" />
+                        <note dur="brevis" oct="4" pname="f" />
+                        <note dur="brevis" oct="4" pname="g" />
+                        <note dur="brevis" oct="4" pname="f" />
+                        <note dur="brevis" oct="4" pname="e" />
+                        <note dur="brevis" oct="4" pname="d" />
+                        <note dur="brevis" oct="4" pname="c" />
+                        <note dur="brevis" oct="4" pname="d" />
+                        <note dur="brevis" oct="4" pname="e" />
+                        <note dur="brevis" oct="4" pname="f" />
+                     </layer>
+                  </staff>
+                  <staff n="2">
+                     <layer n="1">
+                        <mensur sign="C" tempus="2" prolatio="2" />
+                        <note dur="semibrevis" oct="4" pname="e" />
+                        <note dur="semibrevis" oct="4" pname="f" />
+                        <note dur="semibrevis" oct="4" pname="g" />
+                        <note dur="semibrevis" oct="4" pname="f" />
+                        <note dur="semibrevis" oct="4" pname="e" />
+                        <note dur="semibrevis" oct="4" pname="d" />
+                        <note dur="semibrevis" oct="4" pname="c" />
+                        <note dur="semibrevis" oct="4" pname="d" />
+                        <note dur="semibrevis" oct="4" pname="e" />
+                        <note dur="semibrevis" oct="4" pname="f" />
+                        <note dur="semibrevis" oct="4" pname="g" />
+                        <note dur="semibrevis" oct="4" pname="f" />
+                        <note dur="semibrevis" oct="4" pname="e" />
+                        <note dur="semibrevis" oct="4" pname="d" />
+                        <note dur="semibrevis" oct="4" pname="c" />
+                        <note dur="semibrevis" oct="4" pname="d" />
+                        <note dur="semibrevis" oct="4" pname="e" />
+                        <note dur="semibrevis" oct="4" pname="f" />
+                        <note dur="semibrevis" oct="4" pname="g" />
+                        <note dur="semibrevis" oct="4" pname="f" />
+                        <note dur="semibrevis" oct="4" pname="e" />
+                        <note dur="semibrevis" oct="4" pname="d" />
+                        <note dur="semibrevis" oct="4" pname="c" />
+                        <note dur="semibrevis" oct="4" pname="d" />
+                     </layer>
+                  </staff>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
